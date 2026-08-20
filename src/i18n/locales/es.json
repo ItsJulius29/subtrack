@@ -1,0 +1,88 @@
+{
+  "app": {
+    "title": "SubTrack",
+    "tagline": "Tus suscripciones, bajo control"
+  },
+  "summary": {
+    "active": "Activas",
+    "expiring_soon": "Por vencer (7 días)",
+    "overdue": "Vencidas",
+    "monthly_spend": "Gasto mensual estimado"
+  },
+  "status": {
+    "active": "Activa",
+    "expiring_soon": "Por vencer",
+    "overdue": "Vencida"
+  },
+  "filters": {
+    "search": "Buscar suscripción…",
+    "all_categories": "Todas las categorías",
+    "all_status": "Todos los estados"
+  },
+  "category": {
+    "streaming": "Streaming",
+    "software": "Software",
+    "gaming": "Gaming",
+    "music": "Música",
+    "cloud": "Nube",
+    "fitness": "Fitness",
+    "other": "Otro"
+  },
+  "cycle": {
+    "weekly": "Semanal",
+    "monthly": "Mensual",
+    "yearly": "Anual"
+  },
+  "list": {
+    "renews_in_days_one": "Vence en {{count}} día",
+    "renews_in_days_other": "Vence en {{count}} días",
+    "renews_today": "Vence hoy",
+    "overdue_by_days_one": "Venció hace {{count}} día",
+    "overdue_by_days_other": "Venció hace {{count}} días",
+    "empty_title": "No se encontraron suscripciones",
+    "empty_body": "Ajusta los filtros o agrega una nueva."
+  },
+  "form": {
+    "add_title": "Nueva suscripción",
+    "edit_title": "Editar suscripción",
+    "name": "Nombre",
+    "category": "Categoría",
+    "cost": "Costo",
+    "currency": "Moneda",
+    "billing_cycle": "Ciclo de facturación",
+    "renewal_date": "Fecha de renovación",
+    "notes": "Notas (opcional)",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "saving": "Guardando…",
+    "add": "Agregar",
+    "error_name_required": "El nombre es obligatorio",
+    "error_cost_positive": "El costo debe ser mayor a 0",
+    "error_date_required": "La fecha de renovación es obligatoria"
+  },
+  "actions": {
+    "add": "Agregar suscripción",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "confirm_delete": "¿Eliminar \"{{name}}\"? Esta acción no se puede deshacer.",
+    "reset_demo_data": "Restaurar datos de ejemplo"
+  },
+  "notifications": {
+    "title": "Notificaciones",
+    "empty": "No hay notificaciones pendientes",
+    "expiring_soon": "{{name}} vence en {{days}} días",
+    "expiring_today": "{{name}} vence hoy",
+    "overdue": "{{name}} está vencida"
+  },
+  "theme": {
+    "toggle": "Cambiar tema"
+  },
+  "loading": "Cargando…",
+  "error": {
+    "generic": "Ocurrió un error. Inténtalo de nuevo."
+  },
+  "footer": {
+    "built_by": "Construido por Julio Gustavo Campos Yerrén como proyecto de portafolio.",
+    "source": "Ver código fuente"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "app": {
+    "title": "SubTrack",
+    "tagline": "Your subscriptions, under control"
+  },
+  "summary": {
+    "active": "Active",
+    "expiring_soon": "Expiring soon (7d)",
+    "overdue": "Overdue",
+    "monthly_spend": "Estimated monthly spend"
+  },
+  "status": {
+    "active": "Active",
+    "expiring_soon": "Expiring soon",
+    "overdue": "Overdue"
+  },
+  "filters": {
+    "search": "Search subscription…",
+    "all_categories": "All categories",
+    "all_status": "All statuses"
+  },
+  "category": {
+    "streaming": "Streaming",
+    "software": "Software",
+    "gaming": "Gaming",
+    "music": "Music",
+    "cloud": "Cloud",
+    "fitness": "Fitness",
+    "other": "Other"
+  },
+  "cycle": {
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "yearly": "Yearly"
+  },
+  "list": {
+    "renews_in_days_one": "Renews in {{count}} day",
+    "renews_in_days_other": "Renews in {{count}} days",
+    "renews_today": "Renews today",
+    "overdue_by_days_one": "Overdue by {{count}} day",
+    "overdue_by_days_other": "Overdue by {{count}} days",
+    "empty_title": "No subscriptions found",
+    "empty_body": "Adjust the filters or add a new one."
+  },
+  "form": {
+    "add_title": "New subscription",
+    "edit_title": "Edit subscription",
+    "name": "Name",
+    "category": "Category",
+    "cost": "Cost",
+    "currency": "Currency",
+    "billing_cycle": "Billing cycle",
+    "renewal_date": "Renewal date",
+    "notes": "Notes (optional)",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saving": "Saving…",
+    "add": "Add",
+    "error_name_required": "Name is required",
+    "error_cost_positive": "Cost must be greater than 0",
+    "error_date_required": "Renewal date is required"
+  },
+  "actions": {
+    "add": "Add subscription",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm_delete": "Delete \"{{name}}\"? This can't be undone.",
+    "reset_demo_data": "Restore demo data"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "No pending notifications",
+    "expiring_soon": "{{name}} renews in {{days}} days",
+    "expiring_today": "{{name}} renews today",
+    "overdue": "{{name}} is overdue"
+  },
+  "theme": {
+    "toggle": "Toggle theme"
+  },
+  "loading": "Loading…",
+  "error": {
+    "generic": "Something went wrong. Please try again."
+  },
+  "footer": {
+    "built_by": "Built by Julio Gustavo Campos Yerrén as a portfolio project.",
+    "source": "View source"
+  }
+}
